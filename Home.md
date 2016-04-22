@@ -4,12 +4,8 @@ First, read the datasheet of the TLC540.
 
 The TLC540 allows you to read up to 11 voltage inputs with 8 bits of resolution. You have something like this:
 
-INPUT A0: 0 to 255
-
-INPUT A1: 0 to 255
-
+* INPUT A0: 0 to 255
+* INPUT A1: 0 to 255
 and so forth
-
-INPUT A10: 0 to 255
-
+* INPUT A10: 0 to 255
 .
