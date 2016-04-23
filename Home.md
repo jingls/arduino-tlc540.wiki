@@ -8,3 +8,5 @@ The TLC540 allows you to read up to 11 voltage inputs with 8 bits of resolution.
 * INPUT A1: 0 to 255
 * and so forth
 * INPUT A10: 0 to 255
+
+The Arduino reads a number from 0 to 255 that corresponds to the voltage level at each input.
